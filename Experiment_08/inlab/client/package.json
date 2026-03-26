@@ -1,0 +1,17 @@
+{
+  "name": "exp08-client",
+  "version": "1.0.0",
+  "description": "Experiment 08 - Express + MongoDB - Update & Delete - React Client",
+  "scripts": {
+    "start": "vite",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0",
+    "@vitejs/plugin-react": "^4.0.0"
+  }
+}

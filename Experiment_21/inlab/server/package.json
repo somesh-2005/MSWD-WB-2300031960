@@ -1,0 +1,20 @@
+{
+  "name": "exp21-server",
+  "version": "1.0.0",
+  "description": "Experiment 21 - Full MERN Capstone - Blog App - Express Server",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "mongoose": "*",
+    "jsonwebtoken": "*",
+    "multer": "*"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.0"
+  }
+}
